@@ -8,6 +8,10 @@ PCでのみ操作可能です
 
 URL: https://oogarasu-raven0.github.io/snake-game-shooter-github-page/
 
+HTML/CSS + Pure JS + Phaser 3 の構成です
+
+Github Pages で公開してます
+
 # 経緯
 
 最近PM業がメインでパワポエクセルばっかりで、コードに触れたかったのと、AIでものつくりしたかったので作りました。デバッグしかしてません。すごいですね。
@@ -19,6 +23,10 @@ URL: https://oogarasu-raven0.github.io/snake-game-shooter-github-page/
 意外とゲーム性があって、強化要素とかを発展させたら人気出そうな気はしました。世に既にありそうですが。
 
 その内SEとかBGMとかもつけてみたいですね。
+
+Phaser 3 を採用したのは、チャッピーがそう回答したからです。愚かな人類。
+
+（これ後で知ったんですが Vampire Survivors のエンジンなんですね。へー・・・）
 
 # TODO
 
